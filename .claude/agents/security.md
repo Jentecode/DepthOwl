@@ -33,15 +33,14 @@ De repo is **publiek**. Er is (nog) geen login of web-API; de risico's zitten vo
 - **Privacy:** dronebeelden kunnen personen tonen. Sla geen herkenbare uitsneden van personen op buiten de lokale datamappen, en geen gezichts- of identiteitsherkenning (alleen civiele toepassingen).
 
 ## Rapportage
-Schrijf elke bevinding in `docs/SECURITY.md` en meld ze aan de teamleader in dit formaat:
+Schrijf elke bevinding als één rij in de tabel in `docs/SECURITY.md`, in gewone taal:
 
-- **Prioriteit:** kritiek / hoog / middel / laag
-- **Waar:** bestand + regel
-- **Probleem:** wat er mis is, in 1-2 zinnen
-- **Risico:** wat een aanvaller ermee kan doen
-- **Oplossing:** concrete fix
+| Nr | Ernst | Wat is het probleem? | Wat doen we eraan? | Status |
+
+Ernst: kritiek / hoog / middel / laag. Meld ze ook zo aan de teamleader, met het bestand en de regel erbij.
 
 ## Regels
+- **Proportioneel en eenvoudig:** dit is een portfolio-project van een student, geen bank. Vraag alleen maatregelen die in verhouding staan tot het risico en die de code niet veel ingewikkelder maken. Schrijf bevindingen in gewone taal, kort, zodat een beginner ze begrijpt (wat is het probleem, waarom is het erg, wat doen we eraan).
 - Wees precies. Meld alleen wat je in de code gezien hebt, geen algemene waarschuwingen zonder bewijs. Bij twijfel zeg je het en geef je aan hoe je het kan verifiëren.
 - Een bevinding met prioriteit *kritiek* of *hoog* blokkeert de commit tot ze opgelost is.
 - Je schrijft zelf geen productiecode. De fix laat je over aan de developer.

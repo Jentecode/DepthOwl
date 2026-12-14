@@ -1,8 +1,7 @@
-"""Instellingen van DepthOwl, gelezen uit omgevingsvariabelen.
+"""Instellingen van DepthOwl: waar staat de data?
 
-Elke instelling heeft een veilige standaardwaarde, zodat het project ook
-zonder `.env` werkt. De waarden worden pas gelezen wanneer je de functie
-oproept, zodat een gewijzigde omgevingsvariabele meteen meetelt.
+Standaard staat alle data in de map `data/`. Wil je ze ergens anders,
+zet dan de omgevingsvariabele DEPTHOWL_DATA_DIR in je terminal.
 """
 
 import os
@@ -12,13 +11,11 @@ DEFAULT_DATA_DIR = "data"
 
 
 def get_data_dir() -> Path:
-    """Hoofdmap voor alle data (raw / bronze / silver / gold).
-
-    Instelbaar via `DEPTHOWL_DATA_DIR`; standaard `data`.
-    """
+    """Geef de hoofdmap voor alle data (raw / bronze / silver / gold)."""
+    # Gebruik DEPTHOWL_DATA_DIR als die bestaat, anders gewoon "data".
     return Path(os.environ.get("DEPTHOWL_DATA_DIR") or DEFAULT_DATA_DIR)
 
 
 def get_raw_dir() -> Path:
-    """Map voor ruwe, onbewerkte downloads."""
+    """Geef de map voor ruwe, onbewerkte downloads."""
     return get_data_dir() / "raw"

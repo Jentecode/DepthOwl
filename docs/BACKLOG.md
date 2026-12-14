@@ -6,10 +6,11 @@ Status: `todo` / `bezig` / `review` / `klaar` / `geblokkeerd`
 ## Fase 0 – Fundament
 - [klaar] Repo-structuur, README, `.gitignore`, `.env.example`, Docker Compose-skelet
 - [klaar] Script dat een klein sample van VisDrone downloadt (na goedkeuring licentie)
-- [klaar] Testopzet (pytest) + één test die slaagt (22 tests)
+- [klaar] Testopzet (pytest) met eenvoudige tests
 - [klaar] Uitleg van de architectuur (privé notities)
-- [todo] Docker-image van PostgreSQL vastpinnen op versie + digest (security S-002, laag)
-- [review] Repo op GitHub zetten (wacht op akkoord van de eigenaar na de uitleg)
+- [todo] PostgreSQL vastzetten op een exacte versie (security S-002, niet dringend)
+- [klaar] Repo op GitHub zetten
+- [review] Alles vereenvoudigen zodat elk bestand begrijpbaar is
 
 ## Fase 1 – Ingestie (raw → bronze)
 - [todo] Video's en beelden inlezen, frames extraheren met een instelbare frame rate

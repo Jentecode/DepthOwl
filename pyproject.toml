@@ -1,22 +1,27 @@
+# De "identiteitskaart" van het project. pip leest dit bestand bij `pip install -e ".[dev]"`.
+
 [build-system]
+# Waarmee het project geïnstalleerd wordt (standaard voor Python)
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "depthowl"
 version = "0.1.0"
-description = "DepthOwl – Drone-Analyse Pipeline: detectie, analyse en diepteschatting op dronebeelden."
+description = "DepthOwl: objecten herkennen en afstand schatten op dronebeelden."
 readme = "README.md"
 requires-python = ">=3.11"
-# Fase 0: geen runtime-dependencies (alleen de standaardbibliotheek).
-# YOLO, OpenCV en torch komen pas in fase 2 (zie README).
+# Packages die de code nodig heeft. Nu nog geen: YOLO en co. komen in fase 2.
 dependencies = []
 
 [project.optional-dependencies]
+# Extra packages voor ontwikkelaars: pytest om te testen
 dev = ["pytest>=8"]
 
 [tool.setuptools.packages.find]
+# De code staat in de map src/
 where = ["src"]
 
 [tool.pytest.ini_options]
+# De tests staan in de map tests/
 testpaths = ["tests"]

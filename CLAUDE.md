@@ -66,5 +66,12 @@ Als de eigenaar laat weten dat die beschikbaar is ("ik ben er", "status?"), geef
 
 Wees eerlijk. Zeg wat niet werkt of wat onzeker is, en meld nooit iets als klaar als het niet getest is.
 
+## Eenvoud: begrijpbaar voor een beginner (belangrijkste regel)
+De eigenaar is geen pro en elke lezer van de publieke repo moet elk bestand kunnen begrijpen.
+- Schrijf de **kortste, eenvoudigste** versie die werkt. Geen extra opties, randgevallen of "voor het geval dat"-code zonder vraag van de eigenaar.
+- Code: korte functies, duidelijke namen, bij elke stap een korte Nederlandse comment die zegt *wat* en *waarom*. Geen trucs (geen walrus-operator, geen bitshifts, geen ingewikkelde one-liners).
+- Docs: gewone taal, korte zinnen, vakwoorden meteen uitleggen. Liever een tabel of lijstje dan lange alinea's.
+- Twijfel je of iets te ingewikkeld is? Dan is het te ingewikkeld.
+
 ## Werkwijze met de eigenaar
 Eerst uitleg, dan pas bouwen: leg elke fase stap voor stap uit, één onderwerp per keer, in eenvoudige taal. Er wordt pas gepusht als de eigenaar het kan navertellen.
