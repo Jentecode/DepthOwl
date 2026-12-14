@@ -1,0 +1,57 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtuele omgevingen ---
+.venv/
+venv/
+env/
+
+# --- Privé leer-notities van de eigenaar ---
+notities/
+
+# --- Geheimen ---
+.env
+.env.*
+!.env.example
+
+# --- Data: nooit in git (alleen de mappenstructuur) ---
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# --- Modelgewichten ---
+*.pt
+*.pth
+*.onnx
+*.safetensors
+models/*
+!models/.gitkeep
+
+# --- Archieven en halve downloads ---
+*.zip
+*.part
+
+# --- Airflow ---
+logs/
+airflow/logs/
+*.log
+
+# --- Lokale Claude-instellingen ---
+.claude/settings.local.json
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

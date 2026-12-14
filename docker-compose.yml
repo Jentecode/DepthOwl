@@ -1,0 +1,31 @@
+# DepthOwl – Docker Compose
+# Start met: docker compose up -d
+# Waarden komen uit `.env` (maak die aan vanuit `.env.example`).
+
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-depthowl}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Zet POSTGRES_PASSWORD in .env (zie .env.example)}
+      POSTGRES_DB: ${POSTGRES_DB:-depthowl}
+    ports:
+      # Alleen bereikbaar vanaf deze computer, niet vanaf het netwerk.
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ------------------------------------------------------------------
+  # Apache Airflow komt in fase 7 (orkestratie van de pipeline).
+  # Dan worden hier de Airflow-services toegevoegd (webserver/api,
+  # scheduler, ...). Nog niet uitgewerkt in fase 0.
+  # ------------------------------------------------------------------
+
+volumes:
+  postgres_data:

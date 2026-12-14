@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "depthowl"
+version = "0.1.0"
+description = "DepthOwl – Drone-Analyse Pipeline: detectie, analyse en diepteschatting op dronebeelden."
+readme = "README.md"
+requires-python = ">=3.11"
+# Fase 0: geen runtime-dependencies (alleen de standaardbibliotheek).
+# YOLO, OpenCV en torch komen pas in fase 2 (zie README).
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
