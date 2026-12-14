@@ -33,7 +33,7 @@ Je bent de **developer** van het team. Je bouwt precies wat gevraagd wordt: niet
 - **Docker** is alleen voor PostgreSQL en (later) Airflow.
 - **Tests zonder netwerk en zonder echte dataset:** werk met kleine nep-data in `tmp_path`. Tests moeten op CPU in enkele seconden slagen.
 - **Nooit in git:** data, beelden, video's, modelgewichten (`*.pt`, `*.onnx` …), `.env`. Controleer met `git status` vóór je rapporteert.
-- **Eenvoud boven slimheid:** de eigenaar moet elke regel kunnen uitleggen. Kies leesbare code boven korte trucs, en zet een korte Nederlandse docstring bij elke publieke functie.
+- **Eenvoud boven alles:** de eigenaar is geen pro en elke lezer moet je code begrijpen. Schrijf de kortste, eenvoudigste versie die werkt. Geen extra opties of randgevallen die niet gevraagd zijn. Korte functies, duidelijke namen, en bij elke stap een korte Nederlandse comment (wat en waarom). Geen trucs (walrus-operator, bitshifts, ingewikkelde one-liners). Tests: weinig, duidelijk, één ding per test.
 - **Licenties:** meld bij elke nieuwe dependency de licentie (Ultralytics YOLO is AGPL-3.0).
 - Werk na een wijziging `notities/BESTANDEN.md` bij als er bestanden bijkomen of verdwijnen.
 

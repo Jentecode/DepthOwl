@@ -1,36 +1,29 @@
-# --- Python ---
+# Bestanden en mappen die NOOIT naar GitHub gaan.
+# Git negeert alles wat hieronder staat.
+
+# Python maakt deze mappen zelf aan tijdens het draaien en installeren
 __pycache__/
-*.py[cod]
 *.egg-info/
-*.egg
-build/
-dist/
-.eggs/
 .pytest_cache/
-.coverage
-htmlcov/
-.mypy_cache/
-.ruff_cache/
 
-# --- Virtuele omgevingen ---
+# Je virtuele Python-omgeving (de geïnstalleerde packages)
 .venv/
-venv/
-env/
 
-# --- Privé leer-notities van de eigenaar ---
-notities/
-
-# --- Geheimen ---
+# Je echte instellingen en wachtwoorden (alleen het sjabloon .env.example mag mee)
 .env
 .env.*
 !.env.example
 
-# --- Data: nooit in git (alleen de mappenstructuur) ---
+# Je privé leer-notities
+notities/
+
+# Alle data (beelden, tabellen). Alleen de lege .gitkeep-bestanden mogen mee,
+# zodat de mappenstructuur op GitHub staat.
 data/**
 !data/**/
 !data/**/.gitkeep
 
-# --- Modelgewichten ---
+# AI-modellen (grote bestanden), waar ze ook staan. Alleen .gitkeep mag mee.
 *.pt
 *.pth
 *.onnx
@@ -38,20 +31,16 @@ data/**
 models/*
 !models/.gitkeep
 
-# --- Archieven en halve downloads ---
+# Gedownloade zips en logbestanden
 *.zip
-*.part
-
-# --- Airflow ---
-logs/
-airflow/logs/
 *.log
+logs/
 
-# --- Lokale Claude-instellingen ---
+# Lokale instellingen van Claude Code en van je editor
 .claude/settings.local.json
+.vscode/
+.idea/
 
-# --- OS / editors ---
+# Rommel die Mac en Windows zelf aanmaken
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
