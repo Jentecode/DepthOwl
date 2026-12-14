@@ -47,7 +47,14 @@ pytest
 
 ## Gemaakt met een AI-team
 
-Dit project is gebouwd door een klein team van AI-agents (teamleader, developer, security), aangestuurd door mij. Alle beslissingen staan in [`docs/BESLISSINGEN.md`](docs/BESLISSINGEN.md), de security-reviews in [`docs/SECURITY.md`](docs/SECURITY.md).
+Dit project is gebouwd door een klein team van AI-agents (teamleader, developer, security), aangestuurd door mij. Alle beslissingen staan in [`docs/BESLISSINGEN.md`](docs/BESLISSINGEN.md). Een security-agent kijkt elke wijziging na.
+
+## Veiligheid
+
+- Geen wachtwoorden in de code: die staan in een lokaal `.env`-bestand dat nooit naar GitHub gaat.
+- Geen beelden, data of AI-modellen in de repo.
+- De databank is alleen bereikbaar vanaf je eigen pc.
+- Het downloadscript controleert de vingerafdruk (SHA256) van de dataset, zodat je zeker het echte bestand hebt.
 
 ## Bronnen en licentie
 

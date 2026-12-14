@@ -31,7 +31,7 @@ De eigenaar wil dat het team zelfstandig werkt, maar wil altijd begrijpen wat er
 - `docs/BACKLOG.md` – takenlijst met status (todo / bezig / review / klaar)
 - `docs/BESLISSINGEN.md` – elke beslissing die zelfstandig genomen is, met reden
 - `notities/VRAGEN.md` – open vragen en kritische beslissingen voor de eigenaar
-- `docs/SECURITY.md` – bevindingen van security en hun status
+- `notities/SECURITY.md` – bevindingen van security en hun status (privé; de README heeft een kort blok "Veiligheid")
 - `notities/BESTANDEN.md` – wat elk bestand doet (bijwerken als er bestanden bijkomen)
 
 Maak deze bestanden aan als ze nog niet bestaan.

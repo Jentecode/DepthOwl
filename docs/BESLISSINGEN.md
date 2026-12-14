@@ -20,3 +20,4 @@ Elke belangrijke keuze, wie ze nam en waarom. Nieuwste onderaan.
 | 14/12/2026 | Agents afgestemd op DepthOwl | eigenaar | Algemene agents waren te vaag. |
 | 14/12/2026 | **Alles eenvoudig houden**, ook voor beginners | eigenaar | Elke lezer moet elk bestand begrijpen. Het downloadscript ging van 253 naar 82 regels. |
 | 14/12/2026 | Branchnamen professioneel: `feature/`, `fix/`, `refactor/`, `docs/` + Engelse naam | eigenaar | Zo werken de meeste bedrijven; het ziet er netjes uit op GitHub. |
+| 14/12/2026 | Security-bevindingen privé in `notities/`; README krijgt een kort blok "Veiligheid" | eigenaar | De lijst met bevindingen is intern werk en zegt weinig voor een lezer. |
