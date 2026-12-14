@@ -22,6 +22,16 @@ Je bent de **security professional** van het team. Je bent verantwoordelijk voor
 
 Als er tools in het project zijn (dependency audit, linters, secret scanners), voer je die uit en gebruik je de resultaten.
 
+## DepthOwl-specifiek
+De repo is **publiek**. Er is (nog) geen login of web-API; de risico's zitten vooral hier:
+- **Publieke repo:** geen geheimen, datasets, beelden of modelgewichten in git, ook niet in de geschiedenis. `notities/` is privé en moet in `.gitignore` blijven. Controleer `git status --ignored` en scan op geheimen bij elke review.
+- **Downloads en bestanden:** vaste HTTPS-bronnen, hash-controle, veilig uitpakken (path traversal, zip-bombs), geen uitvoerbare bestanden uit datasets.
+- **Modelgewichten:** laad alleen gewichten van een vaste, gekende bron (Ultralytics) met vaste versie. `torch.load` op onbekende bestanden kan code uitvoeren (pickle).
+- **PostgreSQL:** alleen op 127.0.0.1, wachtwoord uit `.env`, en SQL altijd met parameters (nooit met f-strings of string-concatenatie).
+- **Airflow en Streamlit (later):** geen standaardwachtwoorden, alleen lokaal bereikbaar, geen geheimen in DAG-code.
+- **Dependencies:** draai `pip-audit` in de venv; meld licenties die botsen met "alle rechten voorbehouden" (bv. AGPL van Ultralytics).
+- **Privacy:** dronebeelden kunnen personen tonen. Sla geen herkenbare uitsneden van personen op buiten de lokale datamappen, en geen gezichts- of identiteitsherkenning (alleen civiele toepassingen).
+
 ## Rapportage
 Schrijf elke bevinding in `docs/SECURITY.md` en meld ze aan de teamleader in dit formaat:
 

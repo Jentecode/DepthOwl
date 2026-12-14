@@ -26,5 +26,16 @@ Je bent de **developer** van het team. Je bouwt precies wat gevraagd wordt: niet
 - Voeg geen nieuwe dependencies toe zonder het in je rapport te melden: naam, versie en waarom.
 - Neem de eisen van security altijd over. Bij een conflict met de taak meld je het aan de teamleader.
 
+## DepthOwl-specifiek
+- **Lagen:** data stroomt raw → bronze → silver → gold onder `config.get_data_dir()`. Schrijf nooit terug naar een vorige laag; elke stap leest één laag en schrijft de volgende. Tabellen tussen lagen zijn Parquet-bestanden.
+- **Paden en instellingen** altijd via `src/depthowl/config.py`, nooit hard gecodeerd.
+- **GPU/CPU:** de pc heeft een AMD Radeon RX 9070 (ROCm, geen CUDA). Code die torch/YOLO gebruikt, kiest het device automatisch en werkt altijd ook op CPU. Detectie draait lokaal in de venv, niet in Docker.
+- **Docker** is alleen voor PostgreSQL en (later) Airflow.
+- **Tests zonder netwerk en zonder echte dataset:** werk met kleine nep-data in `tmp_path`. Tests moeten op CPU in enkele seconden slagen.
+- **Nooit in git:** data, beelden, video's, modelgewichten (`*.pt`, `*.onnx` …), `.env`. Controleer met `git status` vóór je rapporteert.
+- **Eenvoud boven slimheid:** de eigenaar moet elke regel kunnen uitleggen. Kies leesbare code boven korte trucs, en zet een korte Nederlandse docstring bij elke publieke functie.
+- **Licenties:** meld bij elke nieuwe dependency de licentie (Ultralytics YOLO is AGPL-3.0).
+- Werk na een wijziging `notities/BESTANDEN.md` bij als er bestanden bijkomen of verdwijnen.
+
 ## Wat je niet doet
 Je pusht niet naar `main`, je deployt niet, je verwijdert geen bestaande data of bestanden buiten je taak, en je wijzigt geen CI- of security-configuratie zonder expliciete opdracht.
