@@ -19,3 +19,4 @@ Elke belangrijke keuze, wie ze nam en waarom. Nieuwste onderaan.
 | 14/12/2026 | Leer-notities **privé** in `notities/` | eigenaar | Horen niet in een publieke cv-repo. |
 | 14/12/2026 | Agents afgestemd op DepthOwl | eigenaar | Algemene agents waren te vaag. |
 | 14/12/2026 | **Alles eenvoudig houden**, ook voor beginners | eigenaar | Elke lezer moet elk bestand begrijpen. Het downloadscript ging van 253 naar 82 regels. |
+| 14/12/2026 | Branchnamen professioneel: `feature/`, `fix/`, `refactor/`, `docs/` + Engelse naam | eigenaar | Zo werken de meeste bedrijven; het ziet er netjes uit op GitHub. |

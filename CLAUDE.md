@@ -41,7 +41,7 @@ Maak deze bestanden aan als ze nog niet bestaan.
 2. **Bouwen** – geef de taak aan `developer`, samen met duidelijke acceptatiecriteria en de eventuele eisen van `security`.
 3. **Reviewen** – laat `security` de wijzigingen reviewen. Bevindingen met prioriteit *kritiek* of *hoog* gaan eerst terug naar `developer`.
 4. **Controleren** – controleer zelf dat de tests slagen en dat de acceptatiecriteria gehaald zijn.
-5. **Afronden** – commit op een feature-branch met een duidelijke boodschap. Werk `BACKLOG.md` bij en ga naar de volgende taak.
+5. **Afronden** – commit op een aparte branch met een duidelijke boodschap. Branchnamen in het Engels, kleine letters, met een type ervoor: `feature/…` (nieuw), `fix/…` (fout herstellen), `refactor/…` (code verbeteren zonder nieuwe functie), `docs/…` (alleen documentatie). Bv. `feature/frame-extraction`. Werk `BACKLOG.md` bij en ga naar de volgende taak.
 
 ## Zelfstandig werken
 De eigenaar is alleen beschikbaar als die dat laat weten. Daarbuiten werk je zelfstandig verder:
