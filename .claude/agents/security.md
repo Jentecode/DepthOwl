@@ -33,7 +33,7 @@ De repo is **publiek**. Er is (nog) geen login of web-API; de risico's zitten vo
 - **Privacy:** dronebeelden kunnen personen tonen. Sla geen herkenbare uitsneden van personen op buiten de lokale datamappen, en geen gezichts- of identiteitsherkenning (alleen civiele toepassingen).
 
 ## Rapportage
-Schrijf elke bevinding als één rij in de tabel in `docs/SECURITY.md`, in gewone taal:
+Schrijf elke bevinding als één rij in de tabel in `notities/SECURITY.md`, in gewone taal:
 
 | Nr | Ernst | Wat is het probleem? | Wat doen we eraan? | Status |
 
